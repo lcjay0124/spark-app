@@ -1,5 +1,5 @@
 /* 스파크 서비스 워커 — 앱 껍데기는 캐시, API 호출은 그대로 통과 */
-var CACHE = 'spark-v2';
+var CACHE = 'spark-v3';
 var SHELL = [
   './',
   './index.html',
